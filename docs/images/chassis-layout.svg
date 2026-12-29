@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Helvetica,Arial,sans-serif" role="img"><title>SCX10 II layout (seen from above)</title><desc>Front at the left. Steering servo and battery tray side by side at the front, receiver box, ESC and motor on one side, gearbox in the middle, locked axles at both ends</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="440" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">SCX10 II layout (seen from above)</text>
+<rect x="119.0" y="83.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="150" y1="235" x2="150" y2="117.0" stroke="#64748b" stroke-width="3"/>
+<rect x="119.0" y="353.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="150" y1="235" x2="150" y2="353.0" stroke="#64748b" stroke-width="3"/>
+<rect x="679.0" y="83.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="710" y1="235" x2="710" y2="117.0" stroke="#64748b" stroke-width="3"/>
+<rect x="679.0" y="353.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="710" y1="235" x2="710" y2="353.0" stroke="#64748b" stroke-width="3"/>
+<rect x="20" y="175" width="40" height="120" rx="4" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="40.0" y="240.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400"></text>
+<rect x="118" y="192" width="64" height="86" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="150.0" y="232.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Front</text>
+<text x="150.0" y="248.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">axle</text>
+<rect x="200" y="252" width="120" height="40" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="260.0" y="277.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Steering servo</text>
+<rect x="200" y="176" width="235" height="44" rx="4" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="317.5" y="203.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Battery tray</text>
+<rect x="335" y="302" width="100" height="40" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="385.0" y="327.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Receiver box</text>
+<rect x="450" y="302" width="90" height="40" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="495.0" y="327.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">ESC</text>
+<rect x="450" y="250" width="100" height="44" rx="4" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="277.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Motor</text>
+<rect x="450" y="176" width="100" height="66" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="500.0" y="214.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Gearbox</text>
+<rect x="552" y="189" width="52" height="76" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="578.0" y="224.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Slipper,</text>
+<text x="578.0" y="240.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">spur</text>
+<rect x="678" y="192" width="64" height="86" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="710.0" y="232.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Rear</text>
+<text x="710.0" y="248.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">axle</text>
+<rect x="800" y="185" width="36" height="100" rx="4" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="818.0" y="240.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400"></text>
+<line x1="182" y1="235" x2="450" y2="228" stroke="#0f172a" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="604" y1="227" x2="678" y2="232" stroke="#0f172a" stroke-width="4"/>
+<text x="24" y="410" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Front on the left, so the truck’s left side is at the bottom. Dashed line: front driveshaft. From the Trail Honcho manual; not to scale.</text>
+<text x="24" y="428" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">Steel C-channel rails run the full length. Both axles are locked solid. Pink: bumpers.</text>
+</svg>

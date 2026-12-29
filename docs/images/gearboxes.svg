@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Helvetica,Arial,sans-serif" role="img"><title>Three gearboxes, one ratio</title><desc>Tooth counts for the AX10 gearbox in the Cherokee RTR, the LCX gearbox in later trucks and the transfer case gearbox in the Cherokee and UMG10 kits</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="430" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">Three gearboxes, one ratio</text>
+<rect x="18" y="56" width="276" height="300" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="18" y="56" width="276" height="44" rx="8" fill="#fde68a" stroke="#64748b" stroke-width="1.5"/>
+<text x="156" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">AX10 (older three-gear)</text>
+<text x="156" y="122" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Jeep Cherokee RTR only</text>
+<text x="156" y="140" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Shared with the first SCX10</text>
+<circle cx="60" cy="176" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="181" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">20T</text>
+<text x="90" y="181" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Drive gear</text>
+<circle cx="60" cy="222" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="227" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">28T</text>
+<text x="90" y="227" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Idler (no effect on ratio)</text>
+<circle cx="60" cy="268" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="60" y="273" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">52T</text>
+<text x="90" y="273" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Output gear</text>
+<text x="156" y="344" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="700">52 / 20 = 2.60:1</text>
+<rect x="312" y="56" width="276" height="300" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="312" y="56" width="276" height="44" rx="8" fill="#bbf7d0" stroke="#64748b" stroke-width="1.5"/>
+<text x="450" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">LCX</text>
+<text x="450" y="122" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Honcho, Wrangler, Deadbolt,</text>
+<text x="450" y="140" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Raw kit, F-100</text>
+<circle cx="354" cy="176" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="354" y="181" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">20T</text>
+<text x="384" y="181" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Drive gear</text>
+<circle cx="354" cy="222" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="354" y="227" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">28T</text>
+<text x="384" y="227" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Idler (no effect on ratio)</text>
+<circle cx="354" cy="268" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="354" y="273" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">52T</text>
+<text x="384" y="273" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Output gear</text>
+<text x="450" y="344" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="700">52 / 20 = 2.60:1</text>
+<rect x="606" y="56" width="276" height="300" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<rect x="606" y="56" width="276" height="44" rx="8" fill="#ddd6fe" stroke="#64748b" stroke-width="1.5"/>
+<text x="744" y="84" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">Transfer case (2-speed ready)</text>
+<text x="744" y="122" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Cherokee kit, UMG10 kit</text>
+<text x="744" y="140" font-size="12.5" fill="#1e293b" text-anchor="middle" font-weight="400">Two stages</text>
+<circle cx="648" cy="176" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="648" y="181" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">18T</text>
+<text x="678" y="181" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Top shaft, drives 36T</text>
+<circle cx="648" cy="222" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="648" y="227" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">36T</text>
+<text x="678" y="227" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Bottom shaft: 2.00:1</text>
+<circle cx="648" cy="268" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="648" y="273" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">20T</text>
+<text x="678" y="273" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Drives 26T through an idler</text>
+<circle cx="648" cy="314" r="17" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="648" y="319" font-size="12" fill="#0f172a" text-anchor="middle" font-weight="700">26T</text>
+<text x="678" y="319" font-size="13" fill="#1e293b" text-anchor="start" font-weight="400">Output shaft: 1.30:1</text>
+<text x="744" y="344" font-size="14.5" fill="#0f172a" text-anchor="middle" font-weight="700">2.00 x 1.30 = 2.60:1</text>
+<text x="24" y="384" font-size="12" fill="#475569" text-anchor="start" font-weight="400">All three give the same reduction, so one gearing chart covers them. The parts are different: check yours before ordering.</text>
+<text x="24" y="404" font-size="12" fill="#475569" text-anchor="start" font-weight="400">AX10 tooth counts: Axial prints the same ratio chart for the AX10 and the LCX. LCX and transfer case counts are from the parts lists.</text>
+</svg>
